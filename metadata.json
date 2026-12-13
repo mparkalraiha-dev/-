@@ -1,0 +1,6 @@
+{
+  "name": "بوابة الجنة السودانية",
+  "description": "تطبيق إسلامي سوداني شامل يضم القرآن الكريم، الأحاديث النبوية، الأذكار والأدعية، السبحة الإلكترونية، التبرعات عبر بنك برافو وبنكك، والتقويم الهجري والميلادي.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
